@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal de Arrakis — bernardinhoh</title>
+  <desc id="desc">Janela de terminal sobre um horizonte de dunas de Arrakis, com duas luas, um verme de areia e a frase: A especiaria deve fluir.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070604"/>
+      <stop offset="0.5" stop-color="#120c07"/>
+      <stop offset="0.78" stop-color="#361a08"/>
+      <stop offset="1" stop-color="#6b340d"/>
+    </linearGradient>
+
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e08a35" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#b3592a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#b3592a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+
+    <radialGradient id="moon" cx="0.35" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#f1e2b8"/>
+      <stop offset="0.7" stop-color="#d9bd83"/>
+      <stop offset="1" stop-color="#b39255"/>
+    </radialGradient>
+
+    <mask id="moonCut">
+      <rect x="980" y="90" width="180" height="180" fill="#000"/>
+      <circle cx="1052" cy="158" r="56" fill="#fff"/>
+      <circle cx="1082" cy="140" r="52" fill="#000"/>
+    </mask>
+
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="sceneClip">
+      <path d="M25,65 L1255,65 L1255,363 Q1255,379 1239,379 L41,379 Q25,379 25,363 Z"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'CaskaydiaCove Nerd Font Mono', 'JetBrains Mono', 'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace; }
+      .serif { font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, 'DejaVu Serif', 'Times New Roman', serif; }
+      .cursor { animation: blink 1.15s steps(1, end) infinite; }
+      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- window body -->
+  <rect x="24" y="20" width="1232" height="360" rx="16" fill="#0b0906"/>
+
+  <!-- desert scene -->
+  <g clip-path="url(#sceneClip)">
+    <rect x="25" y="65" width="1230" height="314" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#e8d5a3">
+      <circle cx="560" cy="104" r="1.2" opacity="0.4"/>
+      <circle cx="640" cy="132" r="1" opacity="0.3"/>
+      <circle cx="700" cy="92" r="1.3" opacity="0.45"/>
+      <circle cx="768" cy="150" r="1" opacity="0.28"/>
+      <circle cx="826" cy="108" r="1.2" opacity="0.38"/>
+      <circle cx="884" cy="160" r="1" opacity="0.26"/>
+      <circle cx="922" cy="98" r="1.1" opacity="0.34"/>
+      <circle cx="478" cy="142" r="1" opacity="0.26"/>
+      <circle cx="1186" cy="168" r="1.2" opacity="0.3"/>
+      <circle cx="1214" cy="118" r="1" opacity="0.34"/>
+      <circle cx="1002" cy="102" r="1.1" opacity="0.32"/>
+      <circle cx="430" cy="96" r="1" opacity="0.22"/>
+    </g>
+
+    <!-- sun glow on the horizon -->
+    <circle cx="905" cy="304" r="240" fill="url(#sunGlow)"/>
+
+    <!-- large crescent moon -->
+    <g>
+      <circle cx="1052" cy="158" r="60" fill="#d9bd83" opacity="0.12" filter="url(#softGlow)"/>
+      <rect x="990" y="90" width="150" height="160" fill="url(#moon)" mask="url(#moonCut)"/>
+    </g>
+
+    <!-- small moon -->
+    <circle cx="1160" cy="112" r="15" fill="#d8b877" opacity="0.72"/>
+    <circle cx="1160" cy="112" r="24" fill="#d8b877" opacity="0.09"/>
+
+    <!-- distant worm -->
+    <path d="M706,305 C722,270 752,264 780,300" fill="none" stroke="#0b0603" stroke-width="13" stroke-linecap="round"/>
+    <path d="M706,305 C722,270 752,264 780,300" fill="none" stroke="#c9a25a" stroke-width="11" stroke-linecap="round" stroke-dasharray="1.5 8" opacity="0.16"/>
+
+    <!-- dunes -->
+    <path d="M25,306 C140,280 240,286 360,300 C460,312 540,272 660,286 C790,300 860,268 980,284 C1090,298 1180,280 1255,292 L1255,379 L25,379 Z" fill="#2e1d0d"/>
+    <path d="M25,306 C140,280 240,286 360,300 C460,312 540,272 660,286 C790,300 860,268 980,284 C1090,298 1180,280 1255,292" fill="none" stroke="#c9a25a" stroke-width="1.4" opacity="0.22"/>
+
+    <!-- sandworm emerging -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M118,382 C150,300 200,236 262,236 C320,236 352,290 372,330 C384,355 392,370 404,382" stroke="#c9a25a" stroke-width="52" opacity="0.22"/>
+      <path d="M118,382 C150,300 200,236 262,236 C320,236 352,290 372,330 C384,355 392,370 404,382" stroke="#0a0603" stroke-width="48"/>
+      <path d="M118,382 C150,300 200,236 262,236 C320,236 352,290 372,330 C384,355 392,370 404,382" stroke="#c9a25a" stroke-width="46" stroke-dasharray="1.5 13" opacity="0.3"/>
+    </g>
+
+    <path d="M25,336 C160,308 300,332 440,334 C600,336 700,300 840,318 C960,333 1080,310 1255,326 L1255,379 L25,379 Z" fill="#1c1208"/>
+    <path d="M25,336 C160,308 300,332 440,334 C600,336 700,300 840,318 C960,333 1080,310 1255,326" fill="none" stroke="#c9a25a" stroke-width="1.2" opacity="0.14"/>
+
+    <path d="M25,362 C220,340 340,356 520,360 C700,364 860,338 1030,350 C1130,357 1200,350 1255,356 L1255,379 L25,379 Z" fill="#0c0804"/>
+
+    <!-- grain + vignette -->
+    <rect x="25" y="65" width="1230" height="314" filter="url(#grain)" opacity="0.055"/>
+    <rect x="25" y="65" width="1230" height="314" fill="url(#vignette)"/>
+  </g>
+
+  <!-- terminal content -->
+  <text x="62" y="122" class="mono" font-size="22" letter-spacing="0.2">
+    <tspan fill="#c9a25a">bernardinhoh</tspan><tspan fill="#7d6a4a">@</tspan><tspan fill="#c9a25a">arrakis</tspan><tspan fill="#5f4f37">:</tspan><tspan fill="#b3592a">~</tspan><tspan fill="#7d6a4a">$</tspan><tspan fill="#e8d5a3"> whoami</tspan>
+  </text>
+  <rect class="cursor" x="470" y="103" width="11" height="22" fill="#c9a25a"/>
+
+  <text x="62" y="160" class="mono" font-size="16.5" fill="#bfa97b" opacity="0.9">Um humano com uma carapaça de carne,</text>
+  <text x="62" y="185" class="mono" font-size="16.5" fill="#bfa97b" opacity="0.9">mexendo em máquinas com carapaças de metal.</text>
+
+  <!-- motto -->
+  <g>
+    <line x1="300" y1="350" x2="410" y2="350" stroke="#c9a25a" stroke-width="1" opacity="0.35"/>
+    <line x1="870" y1="350" x2="980" y2="350" stroke="#c9a25a" stroke-width="1" opacity="0.35"/>
+    <text x="640" y="357" text-anchor="middle" class="serif" font-size="21" letter-spacing="7" fill="#e8d5a3" opacity="0.92">A ESPECIARIA DEVE FLUIR</text>
+  </g>
+
+  <!-- title bar -->
+  <path d="M25,44 Q25,21 48,21 L1232,21 Q1255,21 1255,44 L1255,65 L25,65 Z" fill="#120e08"/>
+  <line x1="25" y1="65" x2="1255" y2="65" stroke="#2a2013" stroke-width="1"/>
+  <circle cx="54" cy="43" r="6.5" fill="#b3592a"/>
+  <circle cx="78" cy="43" r="6.5" fill="#c9a25a"/>
+  <circle cx="102" cy="43" r="6.5" fill="#5a4526"/>
+  <text x="640" y="48" text-anchor="middle" class="mono" font-size="14" letter-spacing="0.8" fill="#8a7350">bernardinhoh@arrakis: ~/perfil</text>
+  <text x="1228" y="48" text-anchor="end" class="mono" font-size="12" letter-spacing="0.4" fill="#5a4a32">bash — 80×24</text>
+
+  <!-- frame -->
+  <rect x="24" y="20" width="1232" height="360" rx="16" fill="none" stroke="#3a2c18" stroke-width="1.5"/>
+</svg>
