@@ -1,42 +1,36 @@
-<div align="center">
-  <img src="assets/arrakis-terminal.svg" alt="Terminal de Arrakis — bernardinhoh@arrakis:~$ whoami. Um humano com uma carapaça de carne, mexendo em máquinas com carapaças de metal. A especiaria deve fluir." width="100%">
-</div>
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ whoami}}$<br>
+$\color{#bfa97b}{\texttt{Um humano com uma carapaça de}}$<br>
+$\color{#bfa97b}{\texttt{carne, mexendo em máquinas}}$<br>
+$\color{#bfa97b}{\texttt{com carapaças de metal.}}$
 
-### `> whoami`
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ cat local}}$<br>
+$\color{#bfa97b}{\texttt{Brasília — DF · }}\color{#c9a25a}{\texttt{Arrakis}}$
 
-> Um humano com uma carapaça de carne, mexendo em máquinas com carapaças de metal.
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ ls skills}}$<br>
+$\color{#5f4f37}{\texttt{total 7}}$<br>
+$\color{#c9a25a}{\texttt{TypeScript}}\quad\color{#b3592a}{\texttt{Python}}\quad\color{#e8d5a3}{\texttt{Next.js}}$<br>
+$\color{#b3592a}{\texttt{Supabase}}\quad\color{#c9a25a}{\texttt{HTML}}\quad\color{#e8d5a3}{\texttt{CSS}}\quad\color{#c9a25a}{\texttt{Git}}$
 
-`Brasília — DF` · `Arrakis`
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ cat links}}$<br>
+$\color{#c9a25a}{\texttt{github.com/bernardinhoh}}$
 
-### `> ls -l /dev/skills`
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ cat medo}}$<br>
+$\color{#e8d5a3}{\texttt{Não temerei.}}$<br>
+$\color{#bfa97b}{\texttt{O medo é o assassino da mente.}}$<br>
+$\color{#bfa97b}{\texttt{O medo é a pequena morte que traz}}$<br>
+$\color{#bfa97b}{\texttt{a obliteração total.}}$<br>
+$\color{#bfa97b}{\texttt{Eu enfrentarei o meu medo.}}$<br>
+$\color{#bfa97b}{\texttt{Permitirei que passe por cima de}}$<br>
+$\color{#bfa97b}{\texttt{mim e através de mim.}}$<br>
+$\color{#bfa97b}{\texttt{E quando tiver passado, voltarei}}$<br>
+$\color{#bfa97b}{\texttt{o olho interior para ver o}}$<br>
+$\color{#bfa97b}{\texttt{seu rastro.}}$<br>
+$\color{#bfa97b}{\texttt{Onde o medo tiver ido,}}$<br>
+$\color{#bfa97b}{\texttt{não haverá nada.}}$<br>
+$\color{#bfa97b}{\texttt{Somente eu restarei.}}$<br>
+$\color{#5f4f37}{\texttt{— Litania Contra o Medo · Duna}}$
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2a1c10?style=flat-square&logo=typescript&logoColor=c9a25a">
-  <img alt="Python" src="https://img.shields.io/badge/Python-2a1c10?style=flat-square&logo=python&logoColor=c9a25a">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-2a1c10?style=flat-square&logo=nextdotjs&logoColor=c9a25a">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-2a1c10?style=flat-square&logo=supabase&logoColor=c9a25a">
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-2a1c10?style=flat-square&logo=html5&logoColor=c9a25a">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-2a1c10?style=flat-square&logo=css&logoColor=c9a25a">
-  <img alt="Git" src="https://img.shields.io/badge/Git-2a1c10?style=flat-square&logo=git&logoColor=c9a25a">
-</p>
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#e8d5a3}{\texttt{ cat motto}}$<br>
+$\color{#c9a25a}{\texttt{A especiaria deve fluir.}}$
 
-### `> cat /etc/links`
-
-- [github.com/bernardinhoh](https://github.com/bernardinhoh)
-
-### `> cat /etc/litania`
-
-> **Não temerei.**<br>
-> O medo é o assassino da mente.<br>
-> O medo é a pequena morte que traz a obliteração total.<br>
-> Eu enfrentarei o meu medo.<br>
-> Permitirei que passe por cima de mim e através de mim.<br>
-> E quando tiver passado, voltarei o olho interior para ver o seu rastro.<br>
-> Onde o medo tiver ido, não haverá nada.<br>
-> Somente eu restarei.
-
-<p align="right"><sub>— Litania Contra o Medo · Duna</sub></p>
-
-<div align="center">
-  <sub><code>//-- A ESPECIARIA DEVE FLUIR --//</code></sub>
-</div>
+$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\$}}\color{#c9a25a}{\texttt{ ▊}}$
