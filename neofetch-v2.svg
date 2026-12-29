@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470">
+<rect width="920" height="470" rx="14" fill="#0b0f14"/>
+<circle cx="36" cy="30" r="7" fill="#f87171"/><circle cx="60" cy="30" r="7" fill="#fbbf24"/><circle cx="84" cy="30" r="7" fill="#34d399"/>
+<text x="460" y="36" fill="#64748b" font-family="monospace" font-size="14" text-anchor="middle">bernardinhoh@classeTech: ~</text>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" xml:space="preserve">
+<text x="64" y="78" fill="#f8fafc" font-weight="bold">bernardinhoh@classeTech</text>
+<text x="64" y="108" fill="#cbd5e1">-----------------------</text>
+<text x="64" y="138" fill="#cbd5e1">Nome:    Bernardo Felipe Barbosa Teixeira</text>
+<text x="64" y="168" fill="#cbd5e1">Cargo:   CIO — Tecnologia e IA</text>
+<text x="64" y="198" fill="#cbd5e1">Empresa: ClasseTech</text>
+<text x="64" y="228" fill="#cbd5e1">Local:   Brasília — DF, Brasil</text>
+<text x="64" y="258" fill="#cbd5e1">Foco:    automação, IA aplicada e integrações</text>
+<text x="64" y="288" fill="#cbd5e1">Stack:   TypeScript · Python · Next.js</text>
+<text x="64" y="318" fill="#cbd5e1">         Supabase · PostgreSQL · Docker</text>
+<text x="64" y="348" fill="#cbd5e1">         n8n · WhatsApp API · WordPress</text>
+<text x="64" y="378" fill="#cbd5e1">Shell:   zsh · Hyprland</text>
+</g>
+<rect x="64" y="416" width="30" height="16" rx="3" fill="#1e293b"/><rect x="98" y="416" width="30" height="16" rx="3" fill="#334155"/><rect x="132" y="416" width="30" height="16" rx="3" fill="#475569"/><rect x="166" y="416" width="30" height="16" rx="3" fill="#64748b"/><rect x="200" y="416" width="30" height="16" rx="3" fill="#94a3b8"/><rect x="234" y="416" width="30" height="16" rx="3" fill="#38bdf8"/><rect x="268" y="416" width="30" height="16" rx="3" fill="#f8fafc"/>
+</svg>
