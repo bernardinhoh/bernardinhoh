@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470">
+<rect width="920" height="470" rx="14" fill="#0b0f14"/>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" xml:space="preserve">
+<text x="36" y="64" fill="#7dd3fc">                   -`</text>
+<text x="36" y="85" fill="#7dd3fc">                  .o+`</text>
+<text x="36" y="106" fill="#7dd3fc">                 `ooo/</text>
+<text x="36" y="127" fill="#7dd3fc">                `+oooo:</text>
+<text x="36" y="148" fill="#7dd3fc">               `+oooooo:</text>
+<text x="36" y="169" fill="#7dd3fc">               -+oooooo+:</text>
+<text x="36" y="190" fill="#7dd3fc">             `/:-:++oooo+:</text>
+<text x="36" y="211" fill="#7dd3fc">            `/++++/+++++++:</text>
+<text x="36" y="232" fill="#7dd3fc">           `/++++++++++++++:</text>
+<text x="36" y="253" fill="#7dd3fc">          `/+++ooooooooooooo/`</text>
+<text x="36" y="274" fill="#7dd3fc">         ./ooosssso++osssssso+`</text>
+<text x="36" y="295" fill="#7dd3fc">        .oossssso-````/ossssss+`</text>
+<text x="36" y="316" fill="#7dd3fc">       -osssssso.      :ssssssso.</text>
+<text x="36" y="337" fill="#7dd3fc">      :osssssss/        osssso+++.</text>
+<text x="36" y="358" fill="#7dd3fc">     /ossssssss/        +ssssooo/-</text>
+<text x="36" y="379" fill="#7dd3fc">   `/ossssso+/:-        -:/+osssso+-</text>
+<text x="36" y="400" fill="#7dd3fc">  `+sso+:-`                 `.-/+oso:</text>
+<text x="36" y="421" fill="#7dd3fc"> `++:.                           `-/+/</text>
+<text x="36" y="442" fill="#7dd3fc"> .`                                 `/</text>
+<text x="470" y="64" fill="#f8fafc" font-weight="bold">bernardinhoh@arch</text>
+<text x="470" y="88" fill="#cbd5e1">-----------------</text>
+<text x="470" y="112" fill="#cbd5e1">OS:      Arch Linux x86_64</text>
+<text x="470" y="136" fill="#cbd5e1">Host:    Brasília — DF</text>
+<text x="470" y="160" fill="#cbd5e1">Kernel:  carapaça-de-carne</text>
+<text x="470" y="184" fill="#cbd5e1">Shell:   zsh</text>
+<text x="470" y="208" fill="#cbd5e1">DE:      Hyprland</text>
+<text x="470" y="232" fill="#cbd5e1">Skills:  TypeScript · Python</text>
+<text x="470" y="256" fill="#cbd5e1">         Next.js · Supabase</text>
+<text x="470" y="280" fill="#cbd5e1">         HTML · CSS · Git</text>
+<text x="470" y="304" fill="#cbd5e1">Motto:   código limpo</text>
+</g>
+<rect x="470" y="334" width="30" height="16" rx="3" fill="#1e293b"/><rect x="504" y="334" width="30" height="16" rx="3" fill="#334155"/><rect x="538" y="334" width="30" height="16" rx="3" fill="#475569"/><rect x="572" y="334" width="30" height="16" rx="3" fill="#64748b"/><rect x="606" y="334" width="30" height="16" rx="3" fill="#94a3b8"/><rect x="640" y="334" width="30" height="16" rx="3" fill="#7dd3fc"/><rect x="674" y="334" width="30" height="16" rx="3" fill="#f8fafc"/>
+</svg>
