@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./neofetch.svg" width="100%" alt="Bernardo Felipe — neofetch"/>
+<img src="./neofetch-v2.svg" width="100%" alt="Bernardo Felipe — neofetch"/>
 
 <br/>
 
