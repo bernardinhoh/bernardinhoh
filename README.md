@@ -1,7 +1,7 @@
-### Bernardo Felipe
+<div align="center">
 
-Um humano com uma carapaça de carne, mexendo em máquinas com carapaças de metal.
+<img src="./neofetch.svg" width="100%" alt="bernardinhoh@arch — neofetch"/>
 
-Brasília — DF
+<sub>Um humano com uma carapaça de carne, mexendo em máquinas com carapaças de metal.</sub>
 
-TypeScript · Python · Next.js · Supabase · HTML · CSS · Git
+</div>
