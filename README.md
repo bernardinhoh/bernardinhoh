@@ -1,36 +1,52 @@
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ whoami}}$<br>
-$\color{#bfa97b}{\texttt{Um humano com uma carapaça de}}$<br>
-$\color{#bfa97b}{\texttt{carne, mexendo em máquinas}}$<br>
-$\color{#bfa97b}{\texttt{com carapaças de metal.}}$
+<div align="center">
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ cat local}}$<br>
-$\color{#bfa97b}{\texttt{Brasília — DF · }}\color{#c9a25a}{\texttt{Arrakis}}$
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1207,50:b45309,100:f59e0b&height=220&section=header&text=bernardinhoh&fontSize=64&fontColor=fde68a&fontAlignY=38&desc=Arrakis%20%E2%80%94%20Bras%C3%ADlia%2FDF&descSize=18&descColor=fcd34d&descAlignY=58" width="100%" alt="bernardinhoh — Arrakis"/>
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ ls skills}}$<br>
-$\color{#5f4f37}{\texttt{total 7}}$<br>
-$\color{#c9a25a}{\texttt{TypeScript}}\quad\color{#b3592a}{\texttt{Python}}\quad\color{#e8d5a3}{\texttt{Next.js}}$<br>
-$\color{#b3592a}{\texttt{Supabase}}\quad\color{#c9a25a}{\texttt{HTML}}\quad\color{#e8d5a3}{\texttt{CSS}}\quad\color{#c9a25a}{\texttt{Git}}$
+<a href="https://github.com/bernardinhoh">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=640&lines=bernardinhoh%40arrakis%3A+%2F%24+whoami;Um+humano+com+uma+carapa%C3%A7a+de+carne%2C;mexendo+em+m%C3%A1quinas+com+carapa%C3%A7as+de+metal.;A+especiaria+deve+fluir." alt="whoami"/>
+</a>
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ cat links}}$<br>
-$\color{#c9a25a}{\texttt{github.com/bernardinhoh}}$
+<br/>
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ cat medo}}$<br>
-$\color{#e8d5a3}{\texttt{Não temerei.}}$<br>
-$\color{#bfa97b}{\texttt{O medo é o assassino da mente.}}$<br>
-$\color{#bfa97b}{\texttt{O medo é a pequena morte que traz}}$<br>
-$\color{#bfa97b}{\texttt{a obliteração total.}}$<br>
-$\color{#bfa97b}{\texttt{Eu enfrentarei o meu medo.}}$<br>
-$\color{#bfa97b}{\texttt{Permitirei que passe por cima de}}$<br>
-$\color{#bfa97b}{\texttt{mim e através de mim.}}$<br>
-$\color{#bfa97b}{\texttt{E quando tiver passado, voltarei}}$<br>
-$\color{#bfa97b}{\texttt{o olho interior para ver o}}$<br>
-$\color{#bfa97b}{\texttt{seu rastro.}}$<br>
-$\color{#bfa97b}{\texttt{Onde o medo tiver ido,}}$<br>
-$\color{#bfa97b}{\texttt{não haverá nada.}}$<br>
-$\color{#bfa97b}{\texttt{Somente eu restarei.}}$<br>
-$\color{#5f4f37}{\texttt{— Litania Contra o Medo · Duna}}$
+<img src="https://img.shields.io/badge/TypeScript-1a1207?style=for-the-badge&logo=typescript&logoColor=f59e0b" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Python-1a1207?style=for-the-badge&logo=python&logoColor=f59e0b" alt="Python"/>
+<img src="https://img.shields.io/badge/Next.js-1a1207?style=for-the-badge&logo=nextdotjs&logoColor=f59e0b" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Supabase-1a1207?style=for-the-badge&logo=supabase&logoColor=f59e0b" alt="Supabase"/>
+<img src="https://img.shields.io/badge/HTML5-1a1207?style=for-the-badge&logo=html5&logoColor=f59e0b" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1a1207?style=for-the-badge&logo=css3&logoColor=f59e0b" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Git-1a1207?style=for-the-badge&logo=git&logoColor=f59e0b" alt="Git"/>
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#e8d5a3}{\texttt{ cat motto}}$<br>
-$\color{#c9a25a}{\texttt{A especiaria deve fluir.}}$
+<br/><br/>
 
-$\color{#c9a25a}{\texttt{bernardinhoh}}\color{#7d6a4a}{\texttt{@}}\color{#d9b877}{\texttt{arrakis}}\color{#5f4f37}{\texttt{:}}\color{#b3592a}{\texttt{~/}}\color{#7d6a4a}{\texttt{\\$}}\color{#c9a25a}{\texttt{ ▊}}$
+```text
+bernardinhoh@arrakis: /$ cat local
+Brasília — DF · Arrakis
+```
+
+<details>
+<summary><code>bernardinhoh@arrakis: /$ cat medo</code> — <em>Não temerei.</em></summary>
+
+<br/>
+
+*O medo é o assassino da mente.*
+*O medo é a pequena morte que traz a obliteração total.*
+*Eu enfrentarei o meu medo.*
+*Permitirei que passe por cima de mim e através de mim.*
+*E quando tiver passado, voltarei o olho interior para ver o seu rastro.*
+*Onde o medo tiver ido, não haverá nada.*
+*Somente eu restarei.*
+
+— Litania Contra o Medo · *Duna*
+
+</details>
+
+<br/>
+
+```text
+bernardinhoh@arrakis: /$ cat motto
+A especiaria deve fluir.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:b45309,100:1a1207&height=110&section=footer" width="100%" alt=""/>
+
+</div>
